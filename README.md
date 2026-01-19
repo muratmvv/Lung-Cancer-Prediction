@@ -1,26 +1,32 @@
 Akciğer Kanseri Teşhisi İçin Derin Öğrenme Tabanlı Sınıflandırma
-Bu proje, tıbbi görüntüleme verilerini analiz ederek akciğer kanserinin erken teşhisine yardımcı olmak amacıyla geliştirilmiş bir bilgisayarlı görü çalışmasıdır. Proje kapsamında modern evrişimli sinir ağı (CNN) mimarileri kullanılarak yüksek hassasiyetli bir sınıflandırma sistemi hedeflenmiştir.
+Bu çalışma, tıbbi görüntü verileri üzerinden akciğer kanseri teşhisi sürecini otomatize etmek ve doğruluk payını artırmak amacıyla geliştirilmiştir. Proje, derin öğrenme tekniklerini kullanıcı dostu bir arayüzle birleştirerek uçtan uca bir çözüm sunar.
 
 Model Mimarileri ve Yaklaşım
 
-Çalışmada transfer öğrenme (transfer learning) stratejisi izlenerek iki güçlü mimari üzerinde yoğunlaşılmıştır:
+Sınıflandırma performansını en üst düzeye çıkarmak için iki farklı evrişimli sinir ağı mimarisi kullanılmıştır:
 
-DenseNet121: Özelliklerin yeniden kullanımını optimize eden ve gradyan akışını güçlendiren yoğun bağlantı yapısı sayesinde derin katmanlarda etkili öğrenme sağlar.
+DenseNet121: Katmanlar arası yoğun bağlantılar sayesinde düşük parametre sayısıyla karmaşık özellikleri başarıyla analiz eder.
 
-EfficientNetB3: Bileşik ölçeklendirme yöntemi ile parametre verimliliği ve performans arasında optimum denge kurarak tıbbi görüntü analizinde yüksek doğruluk sunar.
+EfficientNetB3: Ölçeklendirme katsayıları sayesinde hesaplama maliyetini düşük tutarken yüksek sınıflandırma başarısı sergiler.
 
-Teknik Özellikler
+İnteraktif Kullanıcı Arayüzü
 
-Proje geliştirme sürecinde aşağıdaki teknik aşamalar uygulanmıştır:
+Eğitilen modellerin pratik kullanımını sağlamak amacıyla Streamlit kütüphanesi kullanılarak bir web arayüzü geliştirilmiştir. app.py dosyası üzerinden erişilebilen bu arayüz; kullanıcıların tıbbi görüntüleri sisteme yüklemesine, modelleri seçmesine ve anlık teşhis sonuçlarını görselleştirmesine olanak tanır.
 
-Görüntü ön işleme ve kontrast iyileştirme teknikleri.
+Teknik Uygulama Detayları
 
-Veri setindeki dengesizliği gidermek adına veri artırma (data augmentation) yöntemleri.
+Proje mimarisi şu temel aşamalardan oluşmaktadır:
 
-TensorFlow ve Keras kütüphaneleri kullanılarak model eğitimi ve hiperparametre optimizasyonu.
+Veri seti ön işleme ve boyutlandırma süreçleri.
 
-Doğruluk, hassasiyet, geri çağırma ve F1 skoru üzerinden kapsamlı performans değerlendirmesi.
+Transfer öğrenme stratejisi ile model eğitimi ve ağırlık optimizasyonu.
 
-Kurulum ve Kullanım
+Streamlit tabanlı dinamik ve tepkisel arayüz tasarımı.
 
-Projenin yerel ortamda çalıştırılması için gerekli kütüphaneler requirements.txt dosyasında tanımlanmıştır. Depoyu klonladıktan sonra ilgili bağımlılıkları yükleyerek eğitim veya test scriptlerini çalıştırabilirsiniz.
+Model performans metriklerinin (Accuracy, Loss, Confusion Matrix) analizi.
+
+Çalıştırma Talimatları
+
+Sistemi yerel makinenizde başlatmak için bağımlılıkları yükledikten sonra terminal üzerinden aşağıdaki komutu çalıştırmanız yeterlidir:
+
+streamlit run app.py
