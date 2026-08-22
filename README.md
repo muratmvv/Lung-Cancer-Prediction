@@ -1,32 +1,70 @@
-Akciğer Kanseri Teşhisi İçin Derin Öğrenme Tabanlı Sınıflandırma
-Bu çalışma, tıbbi görüntü verileri üzerinden akciğer kanseri teşhisi sürecini otomatize etmek ve doğruluk payını artırmak amacıyla geliştirilmiştir. Proje, derin öğrenme tekniklerini kullanıcı dostu bir arayüzle birleştirerek uçtan uca bir çözüm sunar.
+# React.js User Management Dashboard
 
-Model Mimarileri ve Yaklaşım
+[![React](https://img.shields.io/badge/React-18.x-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactjs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 
-Sınıflandırma performansını en üst düzeye çıkarmak için iki farklı evrişimli sinir ağı mimarisi kullanılmıştır:
+A high-performance, modular Admin Dashboard designed for modern web applications to streamline user data management, viewing, and editing processes. Built leveraging the component-based architecture of **React.js**.
 
-DenseNet121: Katmanlar arası yoğun bağlantılar sayesinde düşük parametre sayısıyla karmaşık özellikleri başarıyla analiz eder.
+---
 
-EfficientNetB3: Ölçeklendirme katsayıları sayesinde hesaplama maliyetini düşük tutarken yüksek sınıflandırma başarısı sergiler.
+## 🚀 Key Features & Technical Architecture
 
-İnteraktif Kullanıcı Arayüzü
+The application incorporates several technical optimizations to ensure a smooth user experience and efficient data management:
 
-Eğitilen modellerin pratik kullanımını sağlamak amacıyla Streamlit kütüphanesi kullanılarak bir web arayüzü geliştirilmiştir. app.py dosyası üzerinden erişilebilen bu arayüz; kullanıcıların tıbbi görüntüleri sisteme yüklemesine, modelleri seçmesine ve anlık teşhis sonuçlarını görselleştirmesine olanak tanır.
+* **🧩 Component-Based Architecture:** Constructed using highly reusable, modular, and maintainable React components.
+* **⚡ State Management:** Robust handling of user data and UI states (loading states, error handling, form states) utilizing React Hooks (`useState`, `useEffect`).
+* **📊 Dynamic Data Rendering:** High-performance rendering of user information fetched from REST APIs or local mock datasets.
+* **📝 Form Handling & Validation:** Optimized form control structures designed for seamless user creation and record update operations.
+* **📱 Fully Responsive UI:** Developed with modern CSS layout principles (Grid & Flexbox) to ensure consistency across all device screen sizes.
 
-Teknik Uygulama Detayları
+---
 
-Proje mimarisi şu temel aşamalardan oluşmaktadır:
+## 🛠️ Tech Stack
 
-Veri seti ön işleme ve boyutlandırma süreçleri.
+* **Core Framework:** [React.js](https://reactjs.org/)
+* **Language:** JavaScript (ES6+)
+* **Styling:** CSS3 / Styled Components
+* **Routing:** [React Router](https://reactrouter.com/) (Page navigation & detailed user views)
 
-Transfer öğrenme stratejisi ile model eğitimi ve ağırlık optimizasyonu.
+---
 
-Streamlit tabanlı dinamik ve tepkisel arayüz tasarımı.
+## 📁 Project Structure
 
-Model performans metriklerinin (Accuracy, Loss, Confusion Matrix) analizi.
+```text
+├── public/
+├── src/
+│   ├── assets/         # Static files (images, icons)
+│   ├── components/     # Reusable UI components (Tables, Modals, Forms)
+│   ├── pages/          # Page-level components (Dashboard, UserDetails)
+│   ├── services/       # API call handlers & services
+│   ├── App.js          # Main application component & routes
+│   └── index.js        # Entry point
+└── package.json
+Getting Started
+Follow these steps to get a local copy up and running on your machine.
 
-Çalıştırma Talimatları
+Prerequisites
+Node.js (v14.0.0 or higher recommended)
 
-Sistemi yerel makinenizde başlatmak için bağımlılıkları yükledikten sonra terminal üzerinden aşağıdaki komutu çalıştırmanız yeterlidir:
+npm or yarn
 
-streamlit run app.py
+Installation
+Clone the repository:
+
+Bash
+git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+cd your-repo-name
+Install dependencies:
+
+Bash
+npm install
+Start the development server:
+
+Bash
+npm start
+Open in browser:
+Navigate to http://localhost:3000 to view the app.
+```
+# 📄 License
+# Distributed under the MIT License. See LICENSE for more information.
